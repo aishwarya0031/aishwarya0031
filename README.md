@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**aishwarya0031/aishwarya0031** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Aishwarya Deshmukh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Computer Science Engineer | AI & Analytics
+
+Software Development · Artificial Intelligence · Problem Solving
+
+Building practical applications and exploring technologies across software engineering and AI.
+
+[LinkedIn](https://www.linkedin.com/in/deshmukhaishwarya) · [LeetCode](https://leetcode.com/u/Aishwarya_031/) · [GitHub](https://github.com/aishwarya0031)
+
+</div>
+
+---
+
+## About Me
+
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Analytics at MIT ADT University, Pune.
+
+- 💻 Working with Java, Python and JavaScript.
+- 🌐 Building web applications using HTML, CSS, React and Node.js.
+- 🗄️ Exploring database design, SQL and MongoDB.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Generative AI.
+- 🧩 Practicing Data Structures and Algorithms.
+- 🚀 Focused on building functional, scalable and practical software projects.
+
