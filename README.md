@@ -92,12 +92,6 @@ I enjoy solving problems, exploring new technologies, and building practical sof
 
 ---
 
-## 📊 GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aishwarya0031&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=aishwarya0031&theme=tokyonight&hide_border=true)
